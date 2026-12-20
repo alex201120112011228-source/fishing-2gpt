@@ -1,0 +1,25 @@
+buildscript {
+    repositories {
+        maven { url = 'https://maven.minecraftforge.net/' }
+        mavenCentral()
+    }
+    dependencies {
+        classpath 'net.minecraftforge.gradle:ForgeGradle:2.3-SNAPSHOT'
+    }
+}
+
+apply plugin: 'net.minecraftforge.gradle.forge'
+
+version = '2.2'
+group = 'com.example.chubfishingexp'
+archivesBaseName = 'ChubFishingExpansion'
+
+minecraft {
+    version = '1.12.2-14.23.5.2859'
+    runDir = 'run'
+    mappings = 'snapshot_20171003'
+}
+
+dependencies {
+    // Зависимости мода (если нужны)
+}
