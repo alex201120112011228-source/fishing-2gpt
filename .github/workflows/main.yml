@@ -16,7 +16,7 @@ jobs:
           java-version: '8'
       - uses: gradle/actions/setup-gradle@v4
         with:
-         
+          gradle-version: '4.10.3'
       - name: Build with Gradle
         run: |
           if [ -f ./gradlew ]; then
